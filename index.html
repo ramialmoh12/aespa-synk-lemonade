@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A futuristic aespa fan landing page designed and developed by Rami Almohamad." />
+  <title>aespa SYNK Universe | Rami Almohamad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Orbitron:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="grid-layer" aria-hidden="true"></div>
+  <div class="orb orb-one" aria-hidden="true"></div>
+  <div class="orb orb-two" aria-hidden="true"></div>
+  <div class="orb orb-three" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="#top" class="logo" aria-label="aespa home">
+        <span class="logo-mark">æ</span>
+        <span class="logo-text">aespa<span>SYNK</span></span>
+      </a>
+
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#members">Members</a></li>
+        <li><a href="#lemonade">Lemonade</a></li>
+        <li><a href="#player">Play</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#universe">Universe</a></li>
+      </ul>
+    </nav>
+    <div class="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <section class="hero section" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">MY WORLD • AI AVATAR • LEMONADE MODE</p>
+        <h1 id="hero-title">Welcome to the <span>aespa SYNK capsule</span></h1>
+        <p class="hero-text">
+          A fresh aespa-inspired fan landing page with cyber glass, soft neon lemon energy,
+          animated member cards, and a built-in music player section without YouTube.
+        </p>
+        <div class="hero-actions">
+          <a href="#player" class="btn primary">Play LEMONADE</a>
+          <a href="#members" class="btn ghost">Meet the members</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal delay-1" aria-label="aespa group visual">
+        <div class="holo-card hero-card" data-tilt>
+          <div class="scan-line" aria-hidden="true"></div>
+          <img src="https://aespa-official.jp/aspect/wp-content/themes/hotmess2/img/prof/aespa.webp" alt="aespa group official profile visual" />
+          <div class="card-caption">
+            <span>Synk Active</span>
+            <strong>Karina • Winter • Giselle • Ningning</strong>
+          </div>
+        </div>
+        <div class="floating-chip chip-one">æ-Avatar</div>
+        <div class="floating-chip chip-two">Next Level</div>
+        <div class="floating-chip chip-three">Lemonade</div>
+      </div>
+    </section>
+
+    <section class="stats section reveal" aria-label="aespa stats">
+      <div class="stat-card">
+        <span class="counter" data-target="4">0</span>
+        <p>Members</p>
+      </div>
+      <div class="stat-card">
+        <span class="counter" data-target="2020">0</span>
+        <p>Debut Era</p>
+      </div>
+      <div class="stat-card">
+        <span class="counter" data-target="2026">0</span>
+        <p>Lemonade Era</p>
+      </div>
+      <div class="stat-card">
+        <span class="counter" data-target="11">0</span>
+        <p>Album Tracks</p>
+      </div>
+    </section>
+
+    <section class="section members" id="members" aria-labelledby="members-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Member Aura Animation</p>
+        <h2 id="members-title">Choose your SYNK member</h2>
+        <p>Each card has its own glow, hover motion, and data-panel interaction.</p>
+      </div>
+
+      <div class="member-grid">
+        <article class="member-card reveal" data-member="karina" data-role="Leader • Main Dancer • Vocalist" data-color="cyan">
+          <div class="member-image-wrap">
+            <img src="https://aespa-official.jp/aspect/wp-content/themes/hotmess2/img/prof/karina_f.webp" alt="Karina aespa profile visual" />
+            <span class="aura"></span>
+          </div>
+          <div class="member-info">
+            <span>01</span>
+            <h3>Karina</h3>
+            <p>Cool cyber leader energy with sharp stage presence.</p>
+          </div>
+        </article>
+
+        <article class="member-card reveal delay-1" data-member="winter" data-role="Vocalist • Dancer" data-color="pink">
+          <div class="member-image-wrap">
+            <img src="https://aespa-official.jp/aspect/wp-content/themes/hotmess2/img/prof/winter_f.webp" alt="Winter aespa profile visual" />
+            <span class="aura"></span>
+          </div>
+          <div class="member-info">
+            <span>02</span>
+            <h3>Winter</h3>
+            <p>Bright vocal tone with playful ice-crystal style.</p>
+          </div>
+        </article>
+
+        <article class="member-card reveal delay-2" data-member="giselle" data-role="Rapper • Vocalist" data-color="violet">
+          <div class="member-image-wrap">
+            <img src="https://aespa-official.jp/aspect/wp-content/themes/hotmess2/img/prof/giselle_f.webp" alt="Giselle aespa profile visual" />
+            <span class="aura"></span>
+          </div>
+          <div class="member-info">
+            <span>03</span>
+            <h3>Giselle</h3>
+            <p>Digital rap attitude with sleek multilingual charisma.</p>
+          </div>
+        </article>
+
+        <article class="member-card reveal delay-3" data-member="ningning" data-role="Main Vocalist" data-color="lemon">
+          <div class="member-image-wrap">
+            <img src="https://aespa-official.jp/aspect/wp-content/themes/hotmess2/img/prof/ningning_f.webp" alt="Ningning aespa profile visual" />
+            <span class="aura"></span>
+          </div>
+          <div class="member-info">
+            <span>04</span>
+            <h3>Ningning</h3>
+            <p>Powerful vocal color with bold futuristic elegance.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="synk-panel reveal" aria-live="polite">
+        <span class="panel-label">Selected SYNK</span>
+        <h3 id="selected-member">Karina</h3>
+        <p id="selected-role">Leader • Main Dancer • Vocalist</p>
+      </div>
+    </section>
+
+    <section class="section lemonade" id="lemonade" aria-labelledby="lemonade-title">
+      <div class="lemonade-visual reveal">
+        <div class="album-frame" data-tilt>
+          <img src="https://shop-us.aespa.com/cdn/shop/files/5_22UPDATE_SINGLE_CD_Thumbnail.png?v=1779418949&width=1600" alt="aespa LEMONADE official album artwork preview" />
+        </div>
+      </div>
+      <div class="lemonade-copy reveal delay-1">
+        <p class="eyebrow">2026 Comeback Flavor</p>
+        <h2 id="lemonade-title">LEMONADE era, but make it cyber-fresh</h2>
+        <p>
+          This section gives the page a different aespa identity: acidic lemon colors,
+          metallic glass cards, virtual world language, and animated wave bars around the music player.
+        </p>
+        <div class="era-tags">
+          <span>LEMONADE</span>
+          <span>WDA</span>
+          <span>AI Core</span>
+          <span>MY Universe</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section player-section" id="player" aria-labelledby="player-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Play from the page</p>
+        <h2 id="player-title">Official Spotify player</h2>
+        <p>No YouTube button here. Visitors can play the official aespa track directly from the embedded music player.</p>
+      </div>
+
+      <div class="player-shell reveal">
+        <div class="visualizer" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <iframe class="spotify-player" style="border-radius:24px" src="https://open.spotify.com/embed/track/2oR7jPvWPC08Su4KYmKR3O?utm_source=generator" width="100%" height="152" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player for aespa LEMONADE"></iframe>
+        <p class="player-note">For a custom MP3 player, upload only music you own or have permission to use.</p>
+      </div>
+    </section>
+
+    <section class="section gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Hologram Gallery</p>
+        <h2 id="gallery-title">Photos with aespa flavor</h2>
+        <p>Glass cards, animated glow borders, and official source images linked from public artist pages.</p>
+      </div>
+
+      <div class="filter-controls reveal" aria-label="Gallery filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="member">Members</button>
+        <button class="filter-btn" data-filter="group">Group</button>
+        <button class="filter-btn" data-filter="album">Album</button>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="gallery-item reveal" data-category="group">
+          <img src="https://aespa-official.jp/aspect/wp-content/themes/hotmess2/img/prof/aespa.webp" alt="aespa group profile" />
+          <figcaption>Group SYNK</figcaption>
+        </figure>
+        <figure class="gallery-item reveal delay-1" data-category="member">
+          <img src="https://aespa-official.jp/aspect/wp-content/themes/hotmess2/img/prof/karina.webp" alt="Karina full profile" />
+          <figcaption>Karina Core</figcaption>
+        </figure>
+        <figure class="gallery-item reveal delay-2" data-category="member">
+          <img src="https://aespa-official.jp/aspect/wp-content/themes/hotmess2/img/prof/winter.webp" alt="Winter full profile" />
+          <figcaption>Winter Spark</figcaption>
+        </figure>
+        <figure class="gallery-item reveal delay-3" data-category="album">
+          <img src="https://shop-us.aespa.com/cdn/shop/files/5_22UPDATE_SINGLE_CD_Thumbnail.png?v=1779418949&width=1200" alt="Lemonade single CD artwork" />
+          <figcaption>Lemonade Drop</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section universe" id="universe" aria-labelledby="universe-title">
+      <div class="universe-copy reveal">
+        <p class="eyebrow">Designed for your GitHub portfolio</p>
+        <h2 id="universe-title">A website with its own aespa world</h2>
+        <p>
+          Built as a static GitHub Pages project with clean HTML, modern CSS, and JavaScript interactions.
+          The design is not a BLACKPINK copy — it has a dedicated aespa universe: cyber lines,
+          lemon light, glass UI, avatar chips, and member SYNK motion.
+        </p>
+      </div>
+      <div class="feature-grid reveal delay-1">
+        <div class="feature-card"><span>01</span><h3>Burger Menu</h3><p>Responsive navigation for mobile screens.</p></div>
+        <div class="feature-card"><span>02</span><h3>Reveal Motion</h3><p>Sections animate smoothly when scrolling.</p></div>
+        <div class="feature-card"><span>03</span><h3>Member Cards</h3><p>Interactive cards update the SYNK data panel.</p></div>
+        <div class="feature-card"><span>04</span><h3>Music Embed</h3><p>Spotify player section without YouTube.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <button class="to-top" aria-label="Scroll to top">↑</button>
+
+  <footer class="footer">
+    <p>Fan-made portfolio concept. All artist names and images belong to their respective owners.</p>
+    <p>Designed & developed by <strong>Rami Almohamad</strong>.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
